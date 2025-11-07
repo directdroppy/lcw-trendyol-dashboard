@@ -39,3 +39,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+ssh-key-2025-10-04.key
+proxies.txt
+.mcp.json
+.env.local
+.claude/settings.local.json
